@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lash Styles &amp; Services | Cida Queiroz Lash Design Studio</title>
+  <meta name="description" content="Explore lash extension styles, editable service details, appointment request form, and digital media trends in beauty." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Consistent Top Navigation (5 Required Pages) -->
+  <header class="site-header">
+    <a href="index.html" class="brand-mark" aria-label="Cida Queiroz Home">
+      <span>Cida</span>
+      <span>Queiroz</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Cida</a></li>
+        <li><a href="services.html" class="active">Lash Styles &amp; Services</a></li>
+        <li><a href="experience.html">Client Experience</a></li>
+        <li><a href="resources.html">Blog &amp; Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Confirmation Modal Pop-up (English) -->
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <span class="section-tag">Request Received</span>
+      <h3 id="modalTitle">Appointment Request Sent</h3>
+      <p id="modalMessage">
+        Thank you! Your appointment inquiry has been recorded in this draft preview. Before publishing, connect this form to Cida's email or booking system.
+      </p>
+      <button type="button" class="btn btn-primary" id="closeModalBtn">Close</button>
+    </div>
+  </div>
+    <!-- Inner Page Header -->
+    <section class="page-hero container">
+      <span class="section-tag">Menu &amp; Booking</span>
+      <h1 class="page-title">Lash Styles &amp; Services</h1>
+      <p class="page-lead">
+        Review foundational lash styles and service options below. Durations, pricing, and final service availability are editable placeholders until confirmed with Cida Queiroz.
+      </p>
+    </section>
+
+    <!-- Editable Lash Styles & Services -->
+    <section class="container section-block">
+      <div class="section-header">
+        <span class="section-tag">Service Menu</span>
+        <h2>Foundational Lash Styles</h2>
+        <p>
+          Each option is tailored during consultation based on natural lash health, eye shape, and maintenance preferences.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-top">
+            <h3>Classic Set</h3>
+            <span class="service-badge">Natural Definition</span>
+          </div>
+          <p class="service-desc">
+            One individual extension applied to one natural lash for subtle length and clean definition—a gentle starting point for first-time clients.
+          </p>
+          <div class="service-meta editable-placeholder">
+            <p><strong>Duration:</strong> [PLACEHOLDER: e.g., 1h 30m – 2h]</p>
+            <p><strong>Price:</strong> [PLACEHOLDER: $XX]</p>
+            <p><strong>Status:</strong> [PLACEHOLDER: Confirm if offered at launch]</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <h3>Hybrid Set</h3>
+            <span class="service-badge">Soft Texture</span>
+          </div>
+          <p class="service-desc">
+            A balanced blend of single classic lashes and lightweight handmade or premade fans for soft fullness and natural dimension.
+          </p>
+          <div class="service-meta editable-placeholder">
+            <p><strong>Duration:</strong> [PLACEHOLDER: e.g., 2h – 2h 15m]</p>
+            <p><strong>Price:</strong> [PLACEHOLDER: $XX]</p>
+            <p><strong>Status:</strong> [PLACEHOLDER: Confirm if offered at launch]</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <h3>Volume Set</h3>
+            <span class="service-badge">Fuller Finish</span>
+          </div>
+          <p class="service-desc">
+            Lightweight multi-lash fans applied to individual natural lashes for a fluffier, fuller appearance while keeping weight balanced.
+          </p>
+          <div class="service-meta editable-placeholder">
+            <p><strong>Duration:</strong> [PLACEHOLDER: e.g., 2h 30m]</p>
+            <p><strong>Price:</strong> [PLACEHOLDER: $XX]</p>
+            <p><strong>Status:</strong> [PLACEHOLDER: Confirm if offered at launch]</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <h3>Lash Removal &amp; Consultation</h3>
+            <span class="service-badge">Care &amp; Guidance</span>
+          </div>
+          <p class="service-desc">
+            Safe, gentle removal of existing extensions or a dedicated style and patch-test consultation before booking a full set.
+          </p>
+          <div class="service-meta editable-placeholder">
+            <p><strong>Duration:</strong> [PLACEHOLDER: e.g., 30m – 45m]</p>
+            <p><strong>Price:</strong> [PLACEHOLDER: $XX]</p>
+            <p><strong>Status:</strong> [PLACEHOLDER: Confirm if offered at launch]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Future of Digital Media (Modules 6-9 Integration) -->
+    <section class="container section-block">
+      <div class="digital-panel">
+        <span class="section-tag">Future of Digital Media</span>
+        <h2>How Digital Trends Shape Beauty Discovery, Promotion &amp; Booking</h2>
+        <p class="panel-intro">
+          As beauty services become more connected online, understanding the difference between established habits and forward-looking projections helps new studios plan responsibly.
+        </p>
+
+        <div class="two-col-grid">
+          <div class="info-box">
+            <h3>Current Facts vs. Future Predictions</h3>
+            <p>
+              <strong>Current Fact:</strong> Prospective clients today commonly discover lash artists through visual social feeds, word-of-mouth referrals, and simple online inquiry or booking forms.
+            </p>
+            <p>
+              <strong>Future Prediction:</strong> Over the coming years, discovery and booking are expected to move further toward hyper-local search, interactive short-form previews, and streamlined scheduling flows that match availability and client preferences automatically.
+            </p>
+          </div>
+
+          <div class="info-box">
+            <h3>Opportunities &amp; Risks</h3>
+            <p>
+              <strong>Opportunities:</strong> Clear educational guides, transparent service expectations, and friction-free appointment requests allow an emerging lash designer to build trust directly with local clients.
+            </p>
+            <p>
+              <strong>Risks:</strong> Relying solely on social algorithms can create uneven visibility, while heavily edited or filtered promotional visuals can set unrealistic expectations about natural lash results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Request Form -->
+    <section class="container section-block" id="appointment-request">
+      <div class="form-wrapper">
+        <div class="form-header">
+          <span class="section-tag">Booking Inquiry</span>
+          <h2>Request an Appointment</h2>
+          <p>
+            Share your preferred style and availability below. <span class="inline-placeholder">[PLACEHOLDER: Clarify whether requests are confirmed manually via email/message or linked to an external booking tool.]</span>
+          </p>
+        </div>
+
+        <form class="appointment-form" id="appointmentForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">Full Name</label>
+              <input type="text" id="clientName" name="clientName" placeholder="Your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientEmail">Email Address</label>
+              <input type="email" id="clientEmail" name="clientEmail" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientContact">Phone or Messaging Handle (Optional)</label>
+              <input type="text" id="clientContact" name="clientContact" placeholder="[PLACEHOLDER: Preferred phone or handle]" />
+            </div>
+
+            <div class="form-group">
+              <label for="lashStyle">Preferred Style</label>
+              <select id="lashStyle" name="lashStyle">
+                <option value="">Select a style (or ask during consultation)</option>
+                <option value="classic">Classic Set</option>
+                <option value="hybrid">Hybrid Set</option>
+                <option value="volume">Volume Set</option>
+                <option value="removal-consultation">Lash Removal &amp; Consultation</option>
+                <option value="unsure">Not Sure Yet — First-Time Client</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="preferredTime">Preferred Days &amp; Time Windows</label>
+            <input type="text" id="preferredTime" name="preferredTime" placeholder="e.g., Weekday mornings or Saturday afternoons" />
+          </div>
+
+          <div class="form-group">
+            <label for="clientNotes">Questions or Notes for Cida</label>
+            <textarea id="clientNotes" name="clientNotes" rows="4" placeholder="Let us know if this is your first set, if you have sensitivities, or if you have any questions."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Appointment Request</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Consistent Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Cida Queiroz</p>
+        <p class="footer-note">Lash Design Studio &bull; Foundations of Digital Media LAB 2</p>
+      </div>
+      <div class="footer-details">
+        <p><strong>Location:</strong> [PLACEHOLDER: Studio Address / Neighborhood]</p>
+        <p><strong>Hours:</strong> [PLACEHOLDER: Business Days &amp; Hours]</p>
+        <p><strong>Contact:</strong> [PLACEHOLDER: Email, Phone &amp; Social Handle]</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
